@@ -1,0 +1,1 @@
+VO2 审计全文抽查：3 篇全文核对（Han2026 AIP / Shi2026 Dalton / Xing2023 MDPI Coatings）0 误判；Nouman2018 因出版商 JS 挑战无法取全文，保持 insufficient 并排除于 92.3% 分母之外。预印本经 Zenodo v2（concept DOI 10.5281/zenodo.25078290 不变，版本 DOI 10.5281/zenodo.25079954）发布。
